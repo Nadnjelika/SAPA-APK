@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-sapa-maroon: #540B0E;
+  --color-sapa-brick: #9E2A2B;
+  --color-sapa-gold: #E09F3E;
+  --color-sapa-teal: #335C67;
+  --color-sapa-cream: #FFF3B0;
+  --color-sapa-canvas: #FAF8F5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #FAF8F5;
+    color: #261616;
+    overflow-x: hidden;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Frosted glass surface tokens */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(84, 11, 14, 0.09);
+  box-shadow: 0 10px 32px -12px rgba(84, 11, 14, 0.08);
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-color: rgba(84, 11, 14, 0.1);
+}
+
+.glass-maroon {
+  background: linear-gradient(135deg, rgba(84, 11, 14, 0.96) 0%, rgba(120, 22, 24, 0.94) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* Tactile hover & tap feedback for cards and buttons */
+.sapa-card-hover {
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sapa-card-hover:hover {
+  transform: translateY(-4px) scale(1.012);
+  box-shadow: 0 20px 40px -14px rgba(84, 11, 14, 0.2),
+    0 0 0 1px rgba(224, 159, 62, 0.32);
+}
+
+.sapa-card-hover:active {
+  transform: scale(0.985);
+}
+
+.sapa-btn-feedback {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms ease;
+}
+
+.sapa-btn-feedback:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 14px 28px -8px rgba(158, 42, 43, 0.38),
+    0 0 18px rgba(224, 159, 62, 0.25);
+}
+
+.sapa-btn-feedback:active {
+  transform: scale(0.96);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

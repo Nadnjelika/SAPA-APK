@@ -1,0 +1,6 @@
+{
+  "name": "SAPA - Sarana Absensi, Penyampaian Informasi dan Aspirasi",
+  "description": "Aplikasi internal perusahaan untuk absensi karyawan, pengumuman informasi perusahaan, dan penyampaian aspirasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
